@@ -1,0 +1,4 @@
+amazon_project/
+__pycache__/
+*.pyc
+.env
