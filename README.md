@@ -5,6 +5,11 @@
 Build a recommendation system that suggests **fashion products** based on user queries like e-commerce searches.
 ---
 
+## Data Source
+- Amazon women’s apparel dataset from Kaggle:  
+  https://www.kaggle.com/datasets/ajaysh/women-apparel-recommendation-engine-amazoncom
+
+---
 ## Approach
 1. **Data Collection & Preprocessing:**  
    - Collected and cleaned Amazon product data.  
